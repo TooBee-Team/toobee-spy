@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "toobee-spy",
+  "version": "${version}",
+  "name": "toobee-spy",
+  "description": "Help to get some memory data and communicate with external application without restarting minecraft server.",
+  "authors": [
+    "Fungus",
+    "Anom"
+  ],
+  "contact": {},
+  "license": "GPL-3.0",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "top.toobee.spy.Main"
+    ]
+  },
+  "mixins": [
+    "toobee-spy.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "~${minecraft_version}",
+    "easyauth": "*"
+  }
+}
